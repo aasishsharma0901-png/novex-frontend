@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+
+Sitemap: connect-src 'self' https://novex-production-8a2cc672.up.railway.app;
