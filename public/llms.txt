@@ -1,0 +1,16 @@
+# NOVEX DIGITAL
+
+> Software studio building websites, web and mobile applications, e-commerce platforms and AI-powered software for growing businesses.
+
+## Services
+
+- Web development: fast, responsive websites and web apps
+- Full stack development: Java, Spring Boot and React products
+- UI/UX design: interfaces and design systems
+- Mobile development: iOS and Android apps
+- E-commerce development: online stores with payments and admin panels
+- AI solutions: summaries, assistants and automation inside your product
+
+## Contact
+
+- [Enquiry form](https://novex1.netlify.app/#contact)
