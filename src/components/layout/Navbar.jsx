@@ -41,6 +41,7 @@ export default function Navbar({ ready }) {
 
   return (
     <>
+    
       <motion.header
         initial={{ y: -100 }}
         animate={{ y: ready ? 0 : -100 }}
